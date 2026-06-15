@@ -1,0 +1,10 @@
+ip 변경 방법
+
+config.ini 파일에서 ip address 변경
+
+
+[bat 파일 생성]
+
+powershell 실행 후 아래 명령어 입력
+
+powershell.exe -ExecutionPolicy Bypass -File "D:\[경로]\generate.ps1"
